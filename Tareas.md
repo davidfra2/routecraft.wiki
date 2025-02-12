@@ -1,7 +1,3 @@
-#Product vision board
-
-https://drive.google.com/drive/folders/131FBMzp5hzTzp1WMFJGxiOxahZZwzvol?usp=drive_link
-
 # Elevator Pitch
 
 Did you know that travelers often spend up to two full workdays planning and booking their trips?  ￼ This extensive planning can consume valuable time during the trip itself, leading to stress and missed opportunities.
@@ -17,4 +13,8 @@ By eliminating the hassle of manual planning, RouteCraft allows you to maximize 
 Explore smarter and travel better with RouteCraft—your intelligent travel guide for an effortless and unforgettable journey in Medellín.
 
 # High level design
+
+# Product vision board 
+
+https://drive.google.com/drive/folders/131FBMzp5hzTzp1WMFJGxiOxahZZwzvol?usp=drive_link
 
