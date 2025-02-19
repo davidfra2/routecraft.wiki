@@ -60,6 +60,61 @@ FRO6: If the user has mobility restrictions, the application shall provide route
 
 FRO7: When the user requests a new route, the application shall avoid repeating places they have already visited, unless the user indicates otherwise.
 
+FRO8: If the user requests help, the application shall display relevant support information based on the request type.
+
+FRO9: When the user uses advanced search, the system shall filter results based on selected criteria and display them within 2 seconds.
+
+FRO10: When the user rates a place, the application shall store the review and use it to improve future recommendations.
+
+FRO11: When the user accesses their travel history, the application shall display previously saved routes.
+
+FRO12: If the user requests restaurant recommendations, the application shall suggest nearby restaurants based on user preferences and current location.
+
+FRO13: If the user wants to make reservations, the application shall allow direct booking of restaurants and activities.
+
+FRO14: When the user checks travel statistics, the application could display graphical insights about past trips and preferences.
+
+FRO15: If the user wants personalized souvenirs, the application could recommend customized merchandise based on visited places.
+
+PRO1: If the internet connection is unstable, the application shall allow access to previously saved routes.
+
+PRO2: If there is high user demand, the application shall optimize system performance to ensure response times remain below 3 seconds.
+
+PRO3: When the user requests transportation options, the application shall display available transport methods with estimated costs and travel times.
+
+PRO4: When the user checks travel statistics, the application shall display graphical insights about past trips and preferences.
+
+PRO5: If the user wants to connect with other travelers, the application could suggest users with similar travel preferences.
+
+UR01: If the user registers with social media, the application shall allow authentication using the chosen platform and synchronize account data.
+
+UR02: If the user enables notifications, the application shall send personalized reminders about upcoming events and route changes.
+
+UR03: If the user wants to share their route, the application shall generate a shareable link or QR code.
+
+UR04: When the user engages in gamification, the application could grant rewards for completed activities.
+
+
+
+
+
+3.1 
+## -Must Have (M) – Requerimientos imprescindibles
+
+FRO1: If the user enables geolocation, the application shall suggest a route based on their current location.
+
+FRO2: If the user specifies their budget, the system shall adjust recommendations to activities and places within the indicated range.
+
+FRO3: After the user completes a route, the application shall request a review of the visited places.
+
+FRO4: If the user indicates their interests (art, gastronomy, nature, etc.), the system shall prioritize related places and activities in the recommendations.
+
+FRO5: When the user enters a specific travel date, the application shall consider temporary events and festivals in the suggested route.
+
+FRO6: If the user has mobility restrictions, the application shall provide routes with guaranteed accessibility.
+
+FRO7: When the user requests a new route, the application shall avoid repeating places they have already visited, unless the user indicates otherwise.
+
 PRO1: If the internet connection is unstable, the application shall allow access to previously saved routes.
 
 PRO2: If there is high user demand, the application shall optimize system performance to ensure response times remain below 3 seconds.
@@ -67,6 +122,8 @@ PRO2: If there is high user demand, the application shall optimize system perfor
 UR01: If the user registers with social media, the application shall allow authentication using the chosen platform and synchronize account data.
 
 FRO10: When the user rates a place, the application shall store the review and use it to improve future recommendations.
+
+## -Should Have (S) – Requerimientos importantes pero no esenciales
 
 FRO8: If the user requests help, the application shall display relevant support information based on the request type.
 
@@ -84,6 +141,8 @@ UR02: If the user enables notifications, the application shall send personalized
 
 UR03: If the user wants to share their route, the application shall generate a shareable link or QR code.
 
+## -Could Have (C) – Requerimientos que sería bueno tener si el tiempo lo permite
+
 FRO14: When the user checks travel statistics, the application could display graphical insights about past trips and preferences.
 
 FRO15: If the user wants personalized souvenirs, the application could recommend customized merchandise based on visited places.
@@ -92,15 +151,6 @@ PRO5: If the user wants to connect with other travelers, the application could s
 
 UR04: When the user engages in gamification, the application could grant rewards for completed activities.
 
-
-
-
-
-
-3.1 External Interfaces
-Geolocation: Integration with GPS.
-Weather: Connection with a weather API.
-Electronic Payments: Support for integration with payment platforms.
 
 3.2 Functions
 If the user enables geolocation, the app will suggest routes based on their current location.
