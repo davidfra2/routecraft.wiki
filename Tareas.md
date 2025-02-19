@@ -13,6 +13,8 @@ By eliminating the hassle of manual planning, RouteCraft allows you to maximize 
 Explore smarter and travel better with RouteCraft—your intelligent travel guide for an effortless and unforgettable journey in Medellín.
 
 # High level design
+![image](https://github.com/user-attachments/assets/7f1b1d98-fdbb-42cc-81f4-8eb1746d78b9)
+
 
 # Product vision board 
 
