@@ -137,7 +137,7 @@ User data synchronization must not exceed 1 second.
 
 The system must support up to 100,000 concurrent users.
 
-3.5 Logical Database Requirements
+3.5 Logical Database Requirements:
 
 Storage of user profiles.
 
@@ -149,7 +149,7 @@ History of user preferences.
 
 Data on user interactions with the app.
 
-3.6 Design Constraints
+3.6 Design Constraints:
 
 Compatible with iOS and Android.
 
