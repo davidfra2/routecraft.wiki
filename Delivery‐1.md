@@ -99,7 +99,7 @@ UR04: When the user engages in gamification, the application could grant rewards
 
 
 ## 3.1 
-## -Must Have (M) – Requerimientos imprescindibles
+## -Must Have (M) –
 
 FRO1: If the user enables geolocation, the application shall suggest a route based on their current location.
 
@@ -123,7 +123,7 @@ UR01: If the user registers with social media, the application shall allow authe
 
 FRO10: When the user rates a place, the application shall store the review and use it to improve future recommendations.
 
-## -Should Have (S) – Requerimientos importantes pero no esenciales
+## -Should Have (S) –
 
 FRO8: If the user requests help, the application shall display relevant support information based on the request type.
 
@@ -141,7 +141,7 @@ UR02: If the user enables notifications, the application shall send personalized
 
 UR03: If the user wants to share their route, the application shall generate a shareable link or QR code.
 
-## -Could Have (C) – Requerimientos que sería bueno tener si el tiempo lo permite
+## -Could Have (C) –
 
 FRO14: When the user checks travel statistics, the application could display graphical insights about past trips and preferences.
 
