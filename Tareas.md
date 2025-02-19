@@ -20,3 +20,12 @@ Explore smarter and travel better with RouteCraft—your intelligent travel guid
 
 https://drive.google.com/drive/folders/131FBMzp5hzTzp1WMFJGxiOxahZZwzvol?usp=drive_link
 
+# first delivery 
+
+https://docs.google.com/document/d/1LrJdDgksksWdsyuEBmzBTH7fbCO8mY1mNx-gV7OkoDM/edit?usp=share_link
+
+# Requirements
+
+[Requirements](https://1drv.ms/x/c/cb89435ec0238cbc/EaWD8qB5YMlOpWcpHfc4hC4BJFG2KsW2WOd47LwrMmWhpQ?e=tSn3xW)
+ 
+
