@@ -1,8 +1,8 @@
-1.1 purpose 
+# 1.1 purpose 
 
 RouteCraft is a mobile application designed to help tourists visiting Medellín discover personalized routes based on their location and interests. Using artificial intelligence, the app generates optimized real-time itineraries to enhance travelers' experiences.
 
-1.2 
+## 1.2 
 
 Product: Mobile application for generating personalized routes.
  Main Functions:
@@ -19,7 +19,7 @@ Enhance the experience of tourists in Medellín.
 Optimize travel time.
 Support local business promotion.
 
-1.3
+ ## 1.3
 
 1.3.1 Product Perspective
 RouteCraft is a standalone application integrated with external mapping and traffic services.
@@ -36,15 +36,15 @@ Users with different interests (adventure, culture, gastronomy).
 Dependence on internet connectivity.
 Accuracy limited by the availability of traffic data.
 
-1.4 Definitions
+## 1.4 Definitions
 API: Application Programming Interface.
 AI: Artificial Intelligence.
 UI: User Interface.
 
-2. References
+# 2. References
 ISO/IEC/IEEE 29148:2011 for requirements specification.
 
-3. Specific Requirements
+# 3. Specific Requirements
 
 FRO1: If the user enables geolocation, the application shall suggest a route based on their current location.
 
