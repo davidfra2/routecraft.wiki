@@ -98,7 +98,7 @@ UR04: When the user engages in gamification, the application could grant rewards
 
 
 
-3.1 
+## 3.1 
 ## -Must Have (M) – Requerimientos imprescindibles
 
 FRO1: If the user enables geolocation, the application shall suggest a route based on their current location.
@@ -152,7 +152,7 @@ PRO5: If the user wants to connect with other travelers, the application could s
 UR04: When the user engages in gamification, the application could grant rewards for completed activities.
 
 
-3.2 Functions
+## 3.2 Functions
 If the user enables geolocation, the app will suggest routes based on their current location.
 
 If the user specifies a budget, the system will adjust recommendations to places within that budget range.
@@ -163,7 +163,7 @@ If the user indicates their interests (art, gastronomy, history), the app will p
 
 When the user enters a travel date, the system will consider available events and festivals on that date.
 
-3.3 Usability Requirements:
+## 3.3 Usability Requirements:
 
 Intuitive and easy-to-navigate interface.
 
@@ -175,7 +175,7 @@ User-based personalization.
 
 Dark mode and adaptable display options.
 
-3.4 Performance Requirements:
+## 3.4 Performance Requirements:
 
 The application must generate routes in less than 3 seconds.
 
@@ -187,7 +187,7 @@ User data synchronization must not exceed 1 second.
 
 The system must support up to 100,000 concurrent users.
 
-3.5 Logical Database Requirements:
+## 3.5 Logical Database Requirements:
 
 Storage of user profiles.
 
@@ -199,7 +199,7 @@ History of user preferences.
 
 Data on user interactions with the app.
 
-3.6 Design Constraints:
+## 3.6 Design Constraints:
 
 Compatible with iOS and Android.
 
