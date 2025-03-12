@@ -76,6 +76,10 @@ FRO14: When the user checks travel statistics, the application could display gra
 
 FRO15: If the user wants personalized souvenirs, the application could recommend customized merchandise based on visited places.
 
+FRO16: The application must allow users to create an account using an email and password.
+
+FRO17: The app must allow you to sign-in and log-out
+
 PRO1: If the internet connection is unstable, the application shall allow access to previously saved routes.
 
 PRO2: If there is high user demand, the application shall optimize system performance to ensure response times remain below 3 seconds.
@@ -94,7 +98,7 @@ UR03: If the user wants to share their route, the application shall generate a s
 
 UR04: When the user engages in gamification, the application could grant rewards for completed activities.
 
-UR05: The application must allow users to create an account using an email and password.
+
 
 
 
@@ -123,9 +127,10 @@ PRO2: If there is high user demand, the application shall optimize system perfor
 
 UR01: If the user registers with social media, the application shall allow authentication using the chosen platform and synchronize account data.
 
-FRO10: When the user rates a place, the application shall store the review and use it to improve future recommendations.
+FRO16: The application must allow users to create an account using an email and password.
 
-UR05: The application must allow users to create an account using an email and password.
+FRO17: The app must allow you to sign-in and log-out
+
 
 ## -Should Have (S) –
 
@@ -144,6 +149,7 @@ FRO13: If the user wants to make reservations, the application shall allow direc
 UR02: If the user enables notifications, the application shall send personalized reminders about upcoming events and route changes.
 
 UR03: If the user wants to share their route, the application shall generate a shareable link or QR code.
+FRO10: When the user rates a place, the application shall store the review and use it to improve future recommendations.
 
 ## -Could Have (C) –
 
