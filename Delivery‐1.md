@@ -94,6 +94,8 @@ UR03: If the user wants to share their route, the application shall generate a s
 
 UR04: When the user engages in gamification, the application could grant rewards for completed activities.
 
+UR05: The application must allow users to create an account using an email and password.
+
 
 
 
@@ -122,6 +124,8 @@ PRO2: If there is high user demand, the application shall optimize system perfor
 UR01: If the user registers with social media, the application shall allow authentication using the chosen platform and synchronize account data.
 
 FRO10: When the user rates a place, the application shall store the review and use it to improve future recommendations.
+
+UR05: The application must allow users to create an account using an email and password.
 
 ## -Should Have (S) –
 
