@@ -74,11 +74,10 @@ FRO13: If the user wants to make reservations, the application shall allow direc
 
 FRO14: When the user checks travel statistics, the application could display graphical insights about past trips and preferences.
 
-FRO15: If the user wants personalized souvenirs, the application could recommend customized merchandise based on visited places.
+FRO15: The app must allow you to sign-in and log-out.
 
 FRO16: The application must allow users to create an account using an email and password.
 
-FRO17: The app must allow you to sign-in and log-out
 
 PRO1: If the internet connection is unstable, the application shall allow access to previously saved routes.
 
