@@ -1,67 +1,72 @@
-# Week 1 - ## Ideation & GitHub Setup
 
-## Monday:
+# Week 1
 
-What did you do this week? We came up with the project idea and created the GitHub repository.
+Monday:
+David: Helped brainstorm project ideas and assisted in setting up the GitHub repository. Faced some challenges installing Git on his local machine. Next week, he will contribute to creating the vision board.
 
-What problems did you have? Some team members had trouble setting up Git on their local machines.
+Juan: Worked on setting up the GitHub repository and ensured that everyone had access. Had trouble configuring Git on his device but managed to resolve it. Next week, he will help design the vision board.
 
-What will you do next week? create a vision board.
+Gerónimo: Assisted in defining the initial project concept and setting up GitHub. Helped troubleshoot Git installation issues for team members. Next week, he will help organize and design the vision board.
 
-# Week 2 - ## Vision Board & Project Planning
-## Monday:
+# Week 2
 
-What did you do this week? We defined the project vision and created a vision board.
+Monday:
+David: Contributed to defining the project vision and structuring the vision board. No major issues this week. Next week, he will help define the project requirements.
 
-What problems did you have? No problems this week
+Juan: Designed part of the vision board and helped clarify the project’s main objectives. No major problems encountered. Next week, he will work on defining the project requirements.
 
-What will you do next week?define project requirements.
+Gerónimo: Assisted in finalizing the vision board and structuring the project planning. No difficulties this week. Next week, he will collaborate on defining the project requirements.
 
-# Week 3 - ## Homepage Development & Requirements
-## Monday:
+# Week 3
 
-What did you do this week? We started developing the homepage and defined the project requirements.
+Monday:
+David: Started working on the homepage layout and assisted in defining the project requirements. Had trouble launching the homepage and debugging the issue. Next week, he will help organize GitHub and prioritize requirements.
 
-What problems did you have? We had a problem launching the homepage
+Juan: Focused on structuring the homepage’s main features and contributed to defining requirements. Encountered issues while launching the homepage. Next week, he will help refine the GitHub structure and work on prioritizing requirements.
 
-What will you do next week? Finish organizing GitHub, prioritize requirements.
+Gerónimo: Assisted in testing the homepage and reviewing the project requirements. Faced challenges getting the homepage to display correctly. Next week, he will help finalize GitHub organization and ensure the requirements are well-structured.
 
-# Week 4 - ## GitHub Organization, Requirements Prioritization & Elevator Speech
-## Monday:
+# Week 4 
 
-What did you do this week? We finished organizing the GitHub repository, prioritized the requirements, and prepared the elevator speech.
+Monday:
+David: Helped finalize the GitHub organization and contributed to prioritizing project requirements. Worked on refining the elevator speech but had to adjust it multiple times to make it more concise. Next week, he will start developing features based on the prioritized requirements and collect initial feedback.
 
-What problems did you have? we had to refine the speech several times to make it concise and impactful.
+Juan: Assisted in structuring the GitHub repository and worked on the elevator speech. Found it challenging to make the speech clear and impactful. Next week, he will focus on development and gathering feedback.
 
-What will you do next week? Continue development based on prioritized features and gather initial feedback.
+Gerónimo: Reviewed the GitHub repository organization and helped improve the elevator speech. Faced challenges making the speech more engaging. Next week, he will continue developing features based on feedback and project priorities.
 
-# #Semana 7
-David: la semana pasada avancé en lo relacionado con la portada principal de la página junto a Juan, y la próxima semana voy a avanzar con algo de los requerimientos, y tuve varios problemas a la hora de compilar la página 
+# Feedback on First Delivery
 
-Juan:en la semana pasada avancé con algo de código de los requerimientos pero aún no están en funcionamiento, la próxima semana ya deben de estar funcionales, y tuve un problema a la hora de utilizar algunas librerías 
+This week, we reviewed the feedback on our first project delivery and identified key strengths and areas for improvement. The project requirements were well defined, and the template was followed correctly in most sections, ensuring a clear and structured presentation. However, some parts of the documentation lacked important section titles, and certain requirements needed more detail to enhance clarity and completeness. Moving forward, we will review and update the document, ensuring all necessary elements are included and properly structured. Additionally, we will refine explanations and conduct an internal review to verify that everything aligns with the required standards before the next submission.
 
-Geronimo:la semana pasada ayude a corregir algunos errores que teníamos en el código, y la próxima semana voy empezar a hacer la implementación de los requisitos para la entrega dos, y tuve varios problemas ya que a la hora de intentar corregir me salía otro error 
+# Week 7
 
-# #Semana 8
+David: Last week, I worked with Juan on the main page layout, and next week, I will work on some of the requirements. I encountered several issues when compiling the page.
 
-David: La semana pasada terminé de organizar la portada de la página y avancé en la documentación de lo que necesita el proyecto. Esta semana voy a enfocarme en hacer un esquema sobre cómo se va a instalar y funcionar el sistema. No tuve problemas grandes, pero escribir la documentación me tomó más tiempo del que pensé.
+Juan: Last week, I worked on some code for the requirements, but they are not functional yet. They should be working by next week. I had trouble using some libraries.
 
-Juan: La semana pasada logré que algunas funciones de la página empezaran a trabajar, aunque tuve que hacer varias pruebas para que funcionaran bien. Esta semana quiero terminar las que faltan. Tuve dificultades porque algunas herramientas que usé no eran compatibles y tuve que buscar otras soluciones.
+Gerónimo: Last week, I helped fix some errors in the code. Next week, I will start implementing the requirements for the second delivery. I encountered several problems because fixing one error would often cause another.
 
-Gerónimo: La semana pasada empecé a programar lo que el proyecto necesita para la siguiente entrega, pero me encontré con varios errores mientras trabajaba. Esta semana voy a hacer un esquema que muestre cómo están organizadas las diferentes partes del sistema. Lo más complicado fue que cuando arreglaba un error, aparecía otro distinto.
+# Week 8
 
-# #Semana 9
+David: Last week, I finished organizing the main page layout and worked on the project documentation. This week, I will focus on creating a diagram of how the system will be installed and function. I didn’t have major issues, but writing the documentation took longer than expected.
 
-David: La semana pasada hice el esquema sobre cómo va a funcionar el sistema en los diferentes dispositivos y plataformas. Esta semana voy a trabajar en la parte que organiza la información del proyecto, asegurándome de que todo tenga sentido. Me costó un poco entender algunos detalles de cómo debería quedar el sistema en general.
+Juan: Last week, I got some of the webpage functions to start working, although I had to run several tests to ensure they worked properly. This week, I want to finish the remaining ones. I had difficulties because some tools I used were not compatible, so I had to find alternative solutions.
 
-Juan: La semana pasada terminé algunas funciones y probé si se integraban bien con el resto del sistema. Esta semana voy a ayudar a organizar un esquema que muestre cómo se relacionan todas las partes del proyecto. El problema que tuve es que algunas funciones no daban los resultados esperados y tuve que revisarlas varias veces.
+Gerónimo: Last week, I started programming the required features for the next delivery, but I ran into multiple errors while working. This week, I will create a diagram that shows how the different parts of the system are organized. The hardest part was that fixing one error would often lead to another.
 
-Gerónimo: La semana pasada trabajé en el esquema que muestra cómo se conectan las diferentes partes del proyecto. Esta semana voy a revisar cómo se está organizando la información dentro del sistema para ver si hay algo que mejorar. Lo más difícil fue encontrar una forma clara de representar toda la información sin que quedara muy enredado.
+# Week 9
 
-# #Semana 10
+David: Last week, I created the diagram outlining how the system will function across different devices and platforms. This week, I will work on structuring the project’s information to ensure everything makes sense. I struggled a bit with understanding some details about how the overall system should be structured.
 
-David: La semana pasada terminé de organizar la información del proyecto y revisé que todo estuviera bien conectado. Esta semana voy a ayudar a preparar la presentación final. No tuve grandes problemas, pero me tomó tiempo hacer que la información estuviera bien estructurada.
+Juan: Last week, I completed some functions and tested how well they integrated with the rest of the system. This week, I will help organize a diagram showing how all project components relate to each other. The main issue I faced was that some functions did not produce the expected results, so I had to review them multiple times.
 
-Juan: La semana pasada ayudé a terminar el esquema de cómo están organizadas las diferentes partes del sistema. Esta semana voy a revisar si la información dentro del proyecto está completa o si hace falta algo. Tuve algunos problemas con el programa que usamos para hacer los esquemas porque no tenía todas las opciones que necesitábamos.
+Gerónimo: Last week, I worked on the diagram illustrating how different parts of the project connect. This week, I will review how the information is organized within the system to see if there’s room for improvement. The hardest part was finding a clear way to represent all the information without making it too confusing.
 
-Gerónimo: La semana pasada revisé la información del sistema y probé si estaba bien organizada. Esta semana voy a hacer los últimos ajustes en el código y revisar que toda la documentación esté en orden. Lo más difícil fue que algunas partes del sistema no estaban organizadas de la mejor manera y tuve que hacer cambios para que funcionaran bien.
+# Week 10
+
+David: Last week, I finished organizing the project’s information and reviewed the overall structure. This week, I will help prepare the final presentation. I didn’t face major problems, but structuring the information properly took time.
+
+Juan: Last week, I helped complete the diagram detailing how the different system components are organized. This week, I will check whether the project information is complete or if anything is missing. I had some issues with the program we used for diagramming since it lacked some necessary options.
+
+Gerónimo: Last week, I reviewed the system’s information and tested its organization. This week, I will make the final code adjustments and ensure all documentation is in order. The most challenging part was reorganizing some system components that weren’t structured optimally.
