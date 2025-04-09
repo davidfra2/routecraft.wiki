@@ -73,8 +73,36 @@ PRO5: If the user wants to connect with other travelers, the application could s
 UR04: When the user engages in gamification, the application could grant rewards for completed activities.
 
 
+#Mission
+Facilitate unique and personalized tourist experiences in Medellín through the use of artificial intelligence, optimizing travel time, promoting local commerce and guaranteeing accessibility for all travelers.
+
+#Vision
+To be the leading application in smart tourism in Latin America, recognized for connecting travelers with authentic destinations, relevant experiences and local services in a sustainable, efficient and inclusive way.
+
+#Slogan
+"Explora tu mundo, nosotros trazamos el camino."
+
+#Tipografía
+Primaria: Poppins – Moderna, clara, versátil, excelente para interfaz móvil.
+
+Secundaria: Roboto o Open Sans – Legibles, compatibles con dispositivos Android/iOS, ideales para bloques de texto y descripciones.
+
+#Paleta de colores
+Inspirada en Medellín, tecnología y aventura:
+
+Verde Antioqueño (#2E8B57): naturaleza, accesibilidad y sostenibilidad.
+
+Amarillo Mango (#FFC107): energía, turismo, alegría.
+
+Azul Urbano (#1E88E5): tecnología, geolocalización, fiabilidad.
+
+Gris Neutro (#9E9E9E): equilibrio, claridad visual.
+
+Blanco (#FFFFFF): limpieza, claridad y modernidad.
 
 
+#Logo
+![image](https://github.com/user-attachments/assets/cbeec1f1-9b7a-4aa1-8c77-4e8fe8c44478)
 
 
 
