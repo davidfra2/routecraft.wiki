@@ -106,7 +106,6 @@ Blanco (#FFFFFF): limpieza, claridad y modernidad.
 
 
 
-Claro, Gerónimo. Aquí te explico cómo cada una de estas **tarjetas de usabilidad** se aplicaría directamente a **RouteCraft**, alineadas con sus funciones y contexto de uso:
 
 ---
 
@@ -186,8 +185,6 @@ Claro, Gerónimo. Aquí te explico cómo cada una de estas **tarjetas de usabili
 - Tutorial interactivo la primera vez que se abre la app.
 
 ---
-
-¿Quieres que estas aplicaciones se documenten como parte de un **manual de diseño UX/UI** o prefieres que las agregue a una propuesta de guía de estilo más completa?
 
 
  
