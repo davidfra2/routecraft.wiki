@@ -71,6 +71,13 @@ Juan: Last week, I helped complete the diagram detailing how the different syste
 
 Gerónimo: Last week, I reviewed the system’s information and tested its organization. This week, I will make the final code adjustments and ensure all documentation is in order. The most challenging part was reorganizing some system components that weren’t structured optimally.
 
+# Second delivery Feedback
+This week, we reviewed the feedback on our second project delivery and identified both accomplishments and areas for improvement. The component and deployment diagrams were properly created using a CASE tool and showed a clear understanding of system architecture. Additionally, the mockups effectively demonstrated the user interface flow, and the video presentation clearly showcased the requirements and current system functionality.
+
+However, several aspects need refinement. The component diagram lacks clear connections to specific functional requirements, and the GitHub activity was limited to one team member, which does not reflect balanced collaboration. The backlog is missing key information such as acceptance criteria, subtasks, and updated statuses. Some functional requirements were partially implemented but not fully operational, including user reviews not displaying correctly and a database structure that requires normalization for better performance.
+
+Moving forward, we will ensure all team members contribute consistently to the repository, update the backlog with detailed information, and make necessary adjustments to the database and system components. We will also schedule and document a retrospective session to reflect on our progress and improve our collaboration for the next delivery.
+
 # Week 11
 David: This week, I worked on analyzing the system behavior based on user-defined budgets. I also started outlining the logic to adjust recommendations accordingly. I faced some difficulty handling overlapping filters, but managed to clarify it. Next week, I will help implement this logic into the recommendation engine.
 
