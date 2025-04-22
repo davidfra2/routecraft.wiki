@@ -105,3 +105,5 @@ David: I worked on the restaurant recommendation logic based on user location an
 Juan: I designed the restaurant recommendation UI and connected it to the backend logic implemented by David and Gerónimo (FRO12). The layout took a while to adapt to small screens. Next week, I will work on polishing UI interactions and documenting the feature.
 
 Gerónimo: I helped integrate restaurant data with the user profile and geolocation inputs, making sure the suggestions matched preferences (FRO12). Matching real-time geolocation data with our suggestion engine was tricky. Next week, I’ll help with the final demo preparation
+
+# Third delivery feedback
