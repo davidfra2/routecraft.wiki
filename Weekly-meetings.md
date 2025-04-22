@@ -70,3 +70,31 @@ David: Last week, I finished organizing the project’s information and reviewed
 Juan: Last week, I helped complete the diagram detailing how the different system components are organized. This week, I will check whether the project information is complete or if anything is missing. I had some issues with the program we used for diagramming since it lacked some necessary options.
 
 Gerónimo: Last week, I reviewed the system’s information and tested its organization. This week, I will make the final code adjustments and ensure all documentation is in order. The most challenging part was reorganizing some system components that weren’t structured optimally.
+
+# Week 11
+David: This week, I worked on analyzing the system behavior based on user-defined budgets. I also started outlining the logic to adjust recommendations accordingly. I faced some difficulty handling overlapping filters, but managed to clarify it. Next week, I will help implement this logic into the recommendation engine.
+
+Juan: I helped define how user interests like art or gastronomy will influence search results. I also reviewed how we can prioritize these interests in the data model. It was challenging to link interests to dynamic content, but I made progress. Next week, I will assist with UI adjustments based on these filters.
+
+Gerónimo: I started designing the advanced search filtering logic and helped David with integrating budget-based recommendation rules. The hardest part was maintaining performance during multi-criteria filtering. Next week, I’ll continue optimizing the filtering mechanism.
+
+# Week 12
+David: I implemented the backend logic to adjust suggestions according to user budgets (FRO2). I also helped Gerónimo test the filtering speed. Some asynchronous calls were tricky to coordinate. Next week, I’ll help document the feature.
+
+Juan: I developed a UI mockup to reflect user interest categories and started coding the prioritization rules (FRO4). The main challenge was making sure the UI reflected changes in real time. Next week, I will refine the interface and test integration with the backend.
+
+Gerónimo: I finalized the core structure for advanced search filters and implemented the time constraint to ensure results display within 2 seconds (FRO9). Debugging the delay from multiple database calls was time-consuming. Next week, I’ll run stress tests and assist Juan with the frontend.
+
+# Week 13
+David: I reviewed and tested the filtering logic developed by Gerónimo to ensure results complied with the 2-second rule (FRO9). I also updated the documentation for the implemented feature. There were no major issues. Next week, I’ll focus on the restaurant recommendation module.
+
+Juan: I completed the interest-based recommendation system and validated it with sample users (FRO4). Some interests conflicted with user location data, but we fixed it. Next week, I’ll help with the restaurant suggestion system.
+
+Gerónimo: I optimized queries to improve performance under advanced search and worked on filtering nearby restaurant data. Handling geolocation queries was a bit complex. Next week, I’ll finalize the integration of the restaurant suggestion feature.
+
+# Week 14
+David: I worked on the restaurant recommendation logic based on user location and preferences (FRO12). I also ran tests to confirm geolocation data matched with accurate restaurant results. I had issues with API response formats. Next week, I’ll help finalize UI testing.
+
+Juan: I designed the restaurant recommendation UI and connected it to the backend logic implemented by David and Gerónimo (FRO12). The layout took a while to adapt to small screens. Next week, I will work on polishing UI interactions and documenting the feature.
+
+Gerónimo: I helped integrate restaurant data with the user profile and geolocation inputs, making sure the suggestions matched preferences (FRO12). Matching real-time geolocation data with our suggestion engine was tricky. Next week, I’ll help with the final demo preparation
