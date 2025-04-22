@@ -83,9 +83,9 @@ To be the leading application in smart tourism in Latin America, recognized for 
 "Explora tu mundo, nosotros trazamos el camino."
 
 # Tipografía
-Primaria: Poppins – Moderna, clara, versátil, excelente para interfaz móvil.
+Primaria: Poppins – Moderna, clara, versátil
 
-Secundaria: Roboto o Open Sans – Legibles, compatibles con dispositivos Android/iOS, ideales para bloques de texto y descripciones.
+Secundaria: Roboto o Open Sans 
 
 # Paleta de colores
 Inspirada en Medellín, tecnología y aventura:
