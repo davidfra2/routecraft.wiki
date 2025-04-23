@@ -1,4 +1,4 @@
-# Diagramas actualizados
+# 1. Architecture & Data
 ## Data model
 ![Diagrama en blanco (1)](https://github.com/user-attachments/assets/0d8176b9-2a22-4f98-91c4-3ec3665afe2f)
 
