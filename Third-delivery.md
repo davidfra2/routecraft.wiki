@@ -2,7 +2,8 @@
 ## Data model
 ![Diagrama en blanco (1)](https://github.com/user-attachments/assets/0d8176b9-2a22-4f98-91c4-3ec3665afe2f)
 ## component diagram
-![image](https://github.com/user-attachments/assets/6c3129c5-d023-477a-8511-2405f5dc4f2a)
+![image](https://github.com/user-attachments/assets/788fb038-7e77-426f-ab89-d0b5e182856f)
+
 
 
 ## Deployment Diagram
