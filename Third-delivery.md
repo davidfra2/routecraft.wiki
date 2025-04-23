@@ -3,7 +3,7 @@
 ![Diagrama en blanco (1)](https://github.com/user-attachments/assets/0d8176b9-2a22-4f98-91c4-3ec3665afe2f)
 
 ## Deployment Diagram
-![Diagrama en blanco](https://github.com/user-attachments/assets/e02f5420-4da3-44e3-9fda-9611102c6fc3)
+![image](https://github.com/user-attachments/assets/48da6761-d885-4438-b23e-819d8b2f1c2c)
 # 2. Corporate Image
 ## Logo
 ![image](https://github.com/user-attachments/assets/9b33f627-57c8-4707-8bdb-48938a0d72eb)
