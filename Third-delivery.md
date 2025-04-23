@@ -46,6 +46,5 @@ Gris Neutro (#9E9E9E): equilibrio, claridad visual.
 
 
 Blanco (#FFFFFF): limpieza, claridad y modernidad.
-![image](https://github.com/user-attachments/assets/10a1dc92-6221-4a82-bef1-0687b3d1d262)
-
+![image](https://github.com/user-attachments/assets/eb935749-2c08-4d58-a9e2-430226096cfb)
 
