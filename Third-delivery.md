@@ -25,7 +25,8 @@ Paleta de colores
 Inspirada en Medellín, tecnología y aventura:
 
 Verde Antioqueño (#2E8B57): naturaleza, accesibilidad y sostenibilidad.
-![image](https://github.com/user-attachments/assets/95ae8f01-6a9a-4783-95c6-7f65a81c66ed)
+![image](https://github.com/user-attachments/assets/40a49ec8-40f5-4ddc-a2b5-cea0326a43d6)
+
 
 
 Amarillo Mango (#FFC107): energía, turismo, alegría.
