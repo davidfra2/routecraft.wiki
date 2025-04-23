@@ -1,6 +1,9 @@
 # 1. Architecture & Data
 ## Data model
 ![Diagrama en blanco (1)](https://github.com/user-attachments/assets/0d8176b9-2a22-4f98-91c4-3ec3665afe2f)
+## component diagram
+![image](https://github.com/user-attachments/assets/6c3129c5-d023-477a-8511-2405f5dc4f2a)
+
 
 ## Deployment Diagram
 ![image](https://github.com/user-attachments/assets/48da6761-d885-4438-b23e-819d8b2f1c2c)
