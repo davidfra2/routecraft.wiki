@@ -4,4 +4,43 @@
 
 ## Deployment Diagram
 ![Diagrama en blanco](https://github.com/user-attachments/assets/e02f5420-4da3-44e3-9fda-9611102c6fc3)
+# 2. Corporate Image
+## Logo
+![image](https://github.com/user-attachments/assets/9b33f627-57c8-4707-8bdb-48938a0d72eb)
+## Mission
+Facilitate unique and personalized tourist experiences in Medellín through the use of artificial intelligence, optimizing travel time, promoting local commerce and guaranteeing accessibility for all travelers.
+## Vision
+To be the leading application in smart tourism in Latin America, recognized for connecting travelers with authentic destinations, relevant experiences and local services in a sustainable, efficient and inclusive way.
+## Slogan
+"Explora tu mundo, nosotros trazamos el camino."
+## Tipografía
+Tipografía
+
+Primaria: Poppins – Moderna, clara, versátil
+
+Secundaria: Roboto o Open Sans
+
+Paleta de colores
+
+Inspirada en Medellín, tecnología y aventura:
+
+Verde Antioqueño (#2E8B57): naturaleza, accesibilidad y sostenibilidad.
+![image](https://github.com/user-attachments/assets/95ae8f01-6a9a-4783-95c6-7f65a81c66ed)
+
+
+Amarillo Mango (#FFC107): energía, turismo, alegría.
+![image](https://github.com/user-attachments/assets/e90d73c9-ddd0-46eb-afbb-d13a619e2c12)
+
+
+Azul Urbano (#1E88E5): tecnología, geolocalización, fiabilidad.
+![image](https://github.com/user-attachments/assets/7e076a21-e9c3-478e-a53f-84e36d488acd)
+
+
+Gris Neutro (#9E9E9E): equilibrio, claridad visual.
+![image](https://github.com/user-attachments/assets/06914b7f-5d32-4ce4-a93f-ce9204f25091)
+
+
+Blanco (#FFFFFF): limpieza, claridad y modernidad.
+![image](https://github.com/user-attachments/assets/10a1dc92-6221-4a82-bef1-0687b3d1d262)
+
 
