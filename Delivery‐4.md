@@ -724,8 +724,8 @@ FR11 | If the user wants to make reservations, the application shall allow   dir
 
 </html>
 
-# 2.2 System design
-## Implementation View 
+# System design
+## 2.2. Implementation View 
 ![image](https://github.com/user-attachments/assets/788fb038-7e77-426f-ab89-d0b5e182856f)
 ## 2.3. Data Model
 ![Diagrama en blanco (1)](https://github.com/user-attachments/assets/0d8176b9-2a22-4f98-91c4-3ec3665afe2f)
