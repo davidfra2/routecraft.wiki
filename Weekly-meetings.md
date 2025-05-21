@@ -110,3 +110,44 @@ Gerónimo: I helped integrate restaurant data with the user profile and geolocat
 This week, we analyzed the feedback from our third project delivery and identified key aspects that require further attention. While the overall progress of the project is evident, there are specific areas that need improvement. One of the main observations was the need to enhance the design of the front-end interface. A more polished and user-friendly design will contribute significantly to the application's usability and overall user experience.
 
 Additionally, instead of simply presenting a list of places, the application should generate a complete route that logically connects these locations. This will provide a more coherent and functional output for users seeking guided paths. Moving forward, we will prioritize improving the visual and interactive aspects of the interface, as well as implement the route generation feature to ensure the system delivers a more integrated and practical solution. Internal testing and design reviews will be conducted to guarantee quality and alignment with user expectations.
+# Week 14
+David:
+This week, I started working on integrating dynamic event data based on the user’s selected travel dates (FRO5). I explored external APIs for local festivals and built the foundation for fetching event data. I had trouble filtering by region at first but managed to fix it. Next week, I’ll continue refining the logic and testing the results.
+
+Juan:
+I began implementing logic to prevent the system from repeating places already visited by the user (FRO7). I modified the travel history schema and updated the route generation logic accordingly. Matching visited locations with new suggestions was tricky. Next week, I’ll complete the logic and start testing.
+
+Gerónimo:
+I focused on the booking module, designing the backend logic to allow restaurant and event reservations directly in the app (FRO13). I created a basic reservation form and tested mock API responses. Some responses were inconsistent, which made testing difficult. Next week, I’ll refine the flow and connect it to the real API.
+
+# Week 15
+David:
+I completed the backend for fetching temporary events (FRO5) and linked it with the calendar component. Users can now get suggestions based on their selected travel dates. I struggled a bit syncing date formats between modules. Next week, I’ll support UI testing and polish error handling.
+
+Juan:
+This week I finalized the logic that avoids recommending previously visited places (FRO7). I added a toggle so users can allow repeats if desired. Getting the toggle to work with route generation took time. Next week, I’ll focus on helping David with frontend testing for the event-based routes.
+
+Gerónimo:
+I added confirmation flows to the reservation system and improved error messaging (FRO13). Users can now simulate bookings through a test API. Integrating calendar-based scheduling was a challenge. Next week, I’ll continue building the restaurant reservation UI with Juan’s help.
+
+# Week 16
+David:
+I helped test the temporary event suggestion feature and confirmed it worked across various travel dates (FRO5). I also worked on improving the accessibility of the generated routes for users with mobility restrictions. Making all routes pass accessibility filters required several checks. Next week, I’ll help refine the testing scripts.
+
+Juan:
+I worked with Gerónimo on the UI for the booking section (FRO13), improving its responsiveness and error handling. We also coordinated test cases for previously visited place filtering (FRO7). Some minor bugs showed up during testing. Next week, I’ll fix UI issues and help polish route accessibility.
+
+Gerónimo:
+I implemented improvements to the geolocation module to better support restaurant and activity suggestions. I also began optimizing route filtering logic based on combined constraints (visited places, user preferences, event availability). Ensuring compatibility across modules was complex. Next week, I’ll finalize integration and run end-to-end tests.
+
+# Week 17
+David:
+I finalized the testing process for the temporary event suggestions and supported Gerónimo with debugging the geolocation-based filters (FRO5 & FRO12). I also updated the documentation for the new modules. No major blockers. Next week, I’ll assist with the Sprint 3 retrospective.
+
+Juan:
+I refined the booking UI and resolved layout bugs on smaller screens (FRO13). I also coordinated the QA checklist with David to verify that all requirements worked as expected. Next week, I’ll help prepare the demo and update the user manual.
+
+Gerónimo:
+I completed the integration of all route filtering and booking modules (FRO5, FRO7, FRO12, FRO13). I also created scripts for automated end-to-end testing. The hardest part was maintaining performance with multiple filters active. Next week, I’ll support the Sprint 3 presentation and assist in preparing final materials.
+
+# last retrospective
