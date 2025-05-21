@@ -816,3 +816,10 @@ FRO16 | The application must allow users to create an account using an   email a
 ## 2.1. Deployment View
 ![image](https://github.com/user-attachments/assets/611db143-f5ae-45da-8a27-8b09bba89698)
 
+# Usability análisis 
+
+Comment / Observation	Possible improvement action	Improvement implementation (Yes / No)
+The login design was confusing for new users	Redesign the login interface for clarity and simplicity	Yes
+Buttons on the homepage are too small on mobile devices	Increase the size and padding of the buttons	No
+Users wanted to see events they could attend	Add a carousel displaying top events in each city	Yes
+Users suggested creating shorter or longer travel routes	Add an option to choose travel route length	No
