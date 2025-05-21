@@ -151,3 +151,10 @@ Gerónimo:
 I completed the integration of all route filtering and booking modules (FRO5, FRO7, FRO12, FRO13). I also created scripts for automated end-to-end testing. The hardest part was maintaining performance with multiple filters active. Next week, I’ll support the Sprint 3 presentation and assist in preparing final materials.
 
 # last retrospective
+This week, we analyzed the feedback from our final project delivery and identified valuable insights for the system’s future development. The evaluation highlighted the strong potential and scalability of our project. One of the most appreciated aspects was the overall functionality and how easily the system could evolve to include new features.
+
+A key suggestion was to add the option for users to search for accommodations in each city, which would make the travel planning process more complete. Additionally, it was proposed to implement a feature that evaluates price-to-quality ratios for these accommodations based on user reviews from platforms such as Airbnb or Booking. These enhancements would significantly increase the value provided to users.
+
+Another positive observation was the effective use of external APIs, especially OpenAI and Google Maps, which not only added useful features to our platform but also helped us understand how to work with third-party tools and services. This project gave us the opportunity to improve both our technical and teamwork skills, and it was an enriching experience that prepared us to take on more complex development challenges in the future.
+
+Moving forward, we aim to keep refining the system by expanding its capabilities and ensuring that the user experience remains intuitive and seamless. We are proud of the progress made and the knowledge gained throughout the project
