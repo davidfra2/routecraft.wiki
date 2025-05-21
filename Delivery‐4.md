@@ -10,16 +10,11 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=Generator content="Microsoft Word 15">
 <meta name=Originator content="Microsoft Word 15">
 <link rel=File-List
-href="file:///C:/Users/chanc/AppData/Local/Packages/oice_16_974fa576_32c1d314_1427/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
-<!--[if gte mso 9]><xml>
- <o:OfficeDocumentSettings>
-  <o:AllowPNG/>
- </o:OfficeDocumentSettings>
-</xml><![endif]-->
+href="file:///C:/Users/chanc/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <link rel=themeData
-href="file:///C:/Users/chanc/AppData/Local/Packages/oice_16_974fa576_32c1d314_1427/AC/Temp/msohtmlclip1/01/clip_themedata.thmx">
+href="file:///C:/Users/chanc/AppData/Local/Temp/msohtmlclip1/01/clip_themedata.thmx">
 <link rel=colorSchemeMapping
-href="file:///C:/Users/chanc/AppData/Local/Packages/oice_16_974fa576_32c1d314_1427/AC/Temp/msohtmlclip1/01/clip_colorschememapping.xml">
+href="file:///C:/Users/chanc/AppData/Local/Temp/msohtmlclip1/01/clip_colorschememapping.xml">
 <!--[if gte mso 9]><xml>
  <w:WordDocument>
   <w:View>Normal</w:View>
@@ -48,6 +43,7 @@ href="file:///C:/Users/chanc/AppData/Local/Packages/oice_16_974fa576_32c1d314_14
    <w:OverrideTableStyleHps/>
    <w:UseFELayout/>
   </w:Compatibility>
+  <w:DoNotOptimizeForBrowser/>
   <m:mathPr>
    <m:mathFont m:val="Cambria Math"/>
    <m:brkBin m:val="before"/>
@@ -798,7 +794,7 @@ FRO10 | When the user rates a place, the application shall store the   review an
 FRO11 | When the user accesses their travel history, the application shall   display previously saved routes. | Yes | Sprint 1
 FRO12 | If the user requests restaurant recommendations, the application   shall suggest nearby restaurants based on user preferences and current   location. | Yes | Sprint 2
 FRO13 | If the user wants to make reservations, the application shall   allow direct booking of restaurants and activities. | Yes | Sprint 3
-FRO14 | When the user checks travel statistics, the application could   display graphical insights about past trips and preferences. | Yes | Sprint 3
+FRO14 | When the user checks travel statistics, the application could   display graphical insights about past trips and preferences. | No | Sprint 3
 FRO15 | The application must allow users to sign in and log out. | Yes | Sprint 1
 FRO16 | The application must allow users to create an account using an   email and password. | Yes | Sprint 1
 
@@ -808,6 +804,7 @@ FRO16 | The application must allow users to create an account using an   email a
 </body>
 
 </html>
+
 
 
 # System design
