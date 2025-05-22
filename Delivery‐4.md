@@ -819,4 +819,7 @@ FRO16 | The application must allow users to create an account using an   email a
 # Usability análisis 
 
 ![image](https://github.com/user-attachments/assets/88b809db-04a1-4d2c-bc0a-a39e8dc578b7)
+# Video
+
+https://youtu.be/Gf05ITyOp5A?si=opwVRoN7pwBD_8I0
 
